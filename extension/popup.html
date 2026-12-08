@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div>
+      <h1>Tab Nap</h1>
+      <div id="version" class="muted"></div>
+    </div>
+  </header>
+
+  <section id="main" hidden>
+    <div class="row">
+      <div>
+        <div class="label">在这个网站启用</div>
+        <div id="host" class="muted"></div>
+      </div>
+      <label class="switch"><input type="checkbox" id="enabled"><span></span></label>
+    </div>
+    <div id="summary" class="summary"></div>
+    <div class="buttons">
+      <button id="sleep" class="primary">💤 立即休眠</button>
+      <button id="settings">⚙️ 设置</button>
+    </div>
+  </section>
+
+  <section id="unavailable" hidden>
+    <p id="why" class="muted"></p>
+  </section>
+
+  <footer>
+    <a href="#" id="shortcuts">设置 Chrome 快捷键</a>
+    <a href="https://github.com/manxichen-boop/tab-nap" target="_blank">GitHub</a>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
